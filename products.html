@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fandom Hub - Products</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+  <div class="logo-group">
+    <img src="img/logo.png" class="logo-img" alt="Logo">
+    <span class="brand">Fandom Hub</span>
+  </div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="profile.html">Profile</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+    </header>
+    <main>
+        <h1>Our Products</h1>
+        <section id="projects" class="projects">
+    <div class="container">
+      <h2 id="topic">Projects</h2>     
+      <div class="slider-wrapper">
+        <button class="slider-btn left" onclick="scrollSlider('projects-slider', -1)">←</button>
+        <div class="slider-track" id="projects-slider">
+          <div class="artist-card" onclick="location.href='js/calc/index.html'" data-category="javascript">
+            <img src="js/images/1.JPG-02ad0ddd-7686-4841-9b6c-37cba014b7c8" alt="Tip Calculator" />
+            <h3>Tip Calculator</h3>
+            <p>Quickly calculate tips based on bill and percentage.</p>
+            <p><strong>Technologies:</strong>HTML, CSS, JavaScript</p>
+            <a href="js/calc/index.html" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/count/index.html'"data-category="javascript">
+            <img src="js/images/4.jpg-c47e880d-2c8a-412f-8e01-472ae83f02a5" alt="Character Counter" />
+            <h3>Character Counter</h3>
+            <p>Real-time counter for characters and words.</p>
+            <p><strong>Technologies:</strong>HTML, CSS, JavaScript</p>
+            <a href="js/count/index.html" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/pomo/index.html'"data-category="javascript">
+            <img src="js/images/3.JPG-3e02114e-4b3d-47e7-aa04-71b4f513d00a" alt="Pomodoro Timer" />
+            <h3>Pomodoro Timer</h3>
+            <p>Boost focus with a 25-minute timer cycle.</p>
+            <p><strong>Technologies:</strong>HTML, CSS, JavaScript</p>
+            <a href="js/pomo/index.html" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/art/index.html'"data-category="html">
+            <img src="js/images/13.jpg" alt="Art Gallery" />
+            <h3>Digital Art Gallery</h3>
+            <p>Showcase of digital art in a gallery format.</p>
+            <p><strong>Technologies:</strong>HTML, CSS</p>
+            <a href="js/art/index.html" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/py/Calculator.py'"data-category="python">
+            <img src="js/images/5.png" alt="Python Calculator" />
+            <h3>Python Calculator</h3>
+            <p>Basic operations via command-line interface.</p>
+            <p><strong>Technologies:</strong>Python</p>
+            <a href="js/py/Calculator.py" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/py/contact_book.py'"data-category="python">
+            <img src="js/images/5.png" alt="Contact Book" />
+            <h3>Contact Book</h3>
+            <p>Simple contact manager with CLI interaction.</p>
+            <p><strong>Technologies:</strong>Python</p>
+            <a href="js/py/contact_book.py" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+          <div class="artist-card" onclick="location.href='js/py/Game.py'"data-category="python">
+            <img src="js/images/2.JPG-2da9a92d-d31b-4858-b504-6591710684bf" alt="Rock Paper Scissors" />
+            <h3>Rock Paper Scissors</h3>
+            <p>Play the classic game against the computer in Python.</p>
+            <p><strong>Technologies:</strong>Python</p>
+            <a href="js/py/Game.py" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+  
+          <div class="artist-card" onclick="location.href='js/py/to_do_list.py'"data-category="python">
+            <img src="js/images/5.png" alt="To Do List" />
+            <h3>To Do List</h3>
+            <p>Keep track of tasks and manage your schedule efficiently.</p>
+            <p><strong>Technologies:</strong>Python</p>
+            <a href="js/py/to_do_list.py" target="_blank" class="live-demo-btn">Live Demo</a>
+          </div>
+        </div>
+        <button class="slider-btn right" onclick="scrollSlider('projects-slider', 1)">→</button>
+    </div>
+  </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Fandom Hub. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
